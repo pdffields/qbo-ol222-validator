@@ -1,0 +1,38 @@
+{
+  "name": "qbo-ol222-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency QuickBooks .QBO, Quicken .QFX, and bank .OFX validator & Error OL-222 / OL-332 auto-repair CLI and ESM library.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "qbo-ol222-validator": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "quickbooks",
+    "qbo",
+    "ofx",
+    "qfx",
+    "ol-222",
+    "ol-332",
+    "web-connect",
+    "accounting",
+    "bookkeeping",
+    "intu-bid"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "homepage": "https://www.pdffields.com/qbo-file-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/qbo-ol222-validator.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
